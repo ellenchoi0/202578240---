@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>최서의 - 소개</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: '맑은 고딕', sans-serif; line-height: 1.6; color: #333; }
+        li { list-style: none; }
+        a { text-decoration: none; color: inherit; }
+
+        .container { padding: 0 20px; }
+
+        #main-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 60px;
+            background-color: white;
+            border-bottom: 2px solid #8bc34a;
+            z-index: 1000;
+        }
+
+        #main-header h1 {
+            text-align: left;
+            line-height: 60px;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        #main-header label {
+            float: right;
+            margin-top: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 40px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            border: 1px solid #8bc34a;
+            border-radius: 5px;
+            color: #8bc34a;
+        }
+
+        #checkbox { display: none; }
+
+        #menu-box {
+            display: none;
+            position: fixed;
+            top: 60px; left: 0; right: 0;
+            background-color: #f1f8e9;
+            border-bottom: 1px solid #c5e1a5;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #checkbox:checked ~ #menu-box {
+            display: block;
+        }
+
+        #menu-box li a {
+            display: block;
+            padding: 15px 20px;
+            border-bottom: 1px solid #dcedc8;
+            text-align: left;
+            color: #558b2f;
+            font-weight: bold;
+        }
+
+        #menu-box li a:hover {
+            background-color: #dcedc8;
+            color: #33691e;
+        }
+
+        body { padding-top: 60px; }
+
+        .content-section {
+            padding: 30px 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .content-section h3 {
+            color: #33691e;
+            border-left: 5px solid #8bc34a;
+            padding-left: 10px;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .content-section h4 {
+            color: #558b2f;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .content-section p {
+            margin-bottom: 10px;
+            text-align: justify;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .intro-text {
+            font-weight: bold; 
+            color: #33691e; 
+            text-align: center; 
+            font-size: 1.1rem;
+            line-height: 1.8;
+            padding: 20px 0;
+        }
+
+        .box-list {
+            background-color: #f1f8e9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .box-list li {
+            margin-bottom: 8px;
+            padding-left: 10px;
+        }
+
+        .content-img {
+            width: 100%;
+            border-radius: 8px;
+            margin: 15px 0;
+            border: 1px solid #ddd;
+        }
+
+        .audio-container {
+            text-align: center;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-top: 1px solid #eee;
+        }
+
+        audio {
+            width: 100%;
+            height: 30px;
+            margin-top: 5px;
+        }
+
+        #main-footer {
+            background-color: #33691e;
+            color: #dcedc8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-header">
+        <div class="container">
+            <label for="checkbox">▼</label>
+            <h1>최서의 포트폴리오</h1>
+            <input type="checkbox" id="checkbox">
+            
+            <ul id="menu-box">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="project.html">PROJECT</a></li>
+                <li><a href="skill.html">SKILL</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <section class="content-section">
+        <h3>자기소개</h3>
+        <p class="intro-text">
+            "긍정적인 에너지로 주변을 밝히고,<br>꼼꼼한 책임감으로 신뢰를 주는 사람이 되고 싶습니다."
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h3>일을 대하는 태도</h3>
+        <h4>"기록하는 꼼꼼함, 소통하는 유연함"</h4>
+        
+        <p><b>기록의 힘을 믿습니다 :</b> 기억력의 한계를 꼼꼼한 메모와 계획으로 채웁니다. 실수를 줄이고 ‘조금 더 나은 방법’을 찾기 위해 점검합니다.</p>
+        <p><b>경청이 먼저입니다 :</b> 진정한 해결은 듣는 것에서 시작됩니다. 내 주장보다는 타인의 말에 귀 기울입니다.</p>
+    </section>
+
+    <section class="content-section">
+        <h3>AI.SW계열을 선택한 계기</h3>
+        <h4>"사람을 위한 따뜻한 기술을 꿈꾸며"</h4>
+        <img src="about.png" alt="기술 이미지" class="content-img">
+        <p>저는 사람들에게 편안함을 주는 존재가 되고 싶습니다. 사람의 불편함을 해결하고 삶을 윤택하게 만드는 도구인 AI와 소프트웨어를 배웁니다.</p>
+        <p>저의 장점인 '경청'과 '꼼꼼함'을 코드에 담아, 사용자가 가장 편안하게 느낄 수 있는 서비스를 만들고 싶어 선택했습니다.</p>
+    </section>
+
+    <section class="content-section">
+        <h3>성격의 장점 3가지</h3>
+        <ul class="box-list">
+            <li>👂 말하기보다 듣기를, 비판보다 공감을 선택합니다.</li>
+            <li>📝 시작한 일은 끝을 봅니다. 계획하고 실행합니다.</li>
+            <li>🔋 긍정적인 태도와 웃음으로 팀의 분위기를 밝게 만듭니다.</li>
+        </ul>
+    </section>
+
+    <section class="content-section">
+        <h3>TMI / 취향</h3>
+        <p>🎶 뮤지컬 영화 <b>&lt;위키드&gt;</b>를 가장 좋아합니다.</p>
+        <img src="wicked.webp" alt="영화 위키드 포스터" class="content-img">
+        <p>이 영화를 통해 "나답게 살아가는 용기"를 얻었습니다.</p>
+    </section>
+
+    <section class="content-section" style="border-bottom: none;">
+        <h3>목표하는 모습</h3>
+        <h4>1년 뒤 (21살)</h4>
+        <p>전공 지식의 기초를 탄탄히 다지며, 실패를 두려워하지 않고 다양한 프로젝트에 도전하겠습니다. 매일매일 성장하는 시기를 보내겠습니다.</p>
+        
+        <h4>3년 뒤 (23살)</h4>
+        <p>단순히 코딩만 잘하는 것이 아니라, 팀원들과 원활하게 소통하며 협력하는 사람이 되어 있겠습니다. 믿고 맡길 수 있는 동료가 되는 것이 목표입니다.</p>
+    </section>
+
+    <div class="audio-container">
+        <p style="font-size: 0.8rem; color: #558b2f; margin-bottom: 5px;">▼SUNO로 제작되었습니다.</p>
+        <audio src="music.mp3" controls loop></audio>
+    </div>
+
+    <footer id="main-footer">
+        <p>Copyright 2025. Choi Seoui. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

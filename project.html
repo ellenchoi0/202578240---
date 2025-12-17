@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>최서의 - 프로젝트</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: '맑은 고딕', sans-serif; line-height: 1.6; color: #333; }
+        li { list-style: none; }
+        a { text-decoration: none; color: inherit; }
+
+        .container { padding: 0 20px; }
+
+        #main-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 60px;
+            background-color: white;
+            border-bottom: 2px solid #8bc34a;
+            z-index: 1000;
+        }
+
+        #main-header h1 {
+            text-align: left;
+            line-height: 60px;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        #main-header label {
+            float: right;
+            margin-top: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 40px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            border: 1px solid #8bc34a;
+            border-radius: 5px;
+            color: #8bc34a;
+        }
+
+        #checkbox { display: none; }
+
+        #menu-box {
+            display: none;
+            position: fixed;
+            top: 60px; left: 0; right: 0;
+            background-color: #f1f8e9;
+            border-bottom: 1px solid #c5e1a5;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #checkbox:checked ~ #menu-box {
+            display: block;
+        }
+
+        #menu-box li a {
+            display: block;
+            padding: 15px 20px;
+            border-bottom: 1px solid #dcedc8;
+            text-align: left;
+            color: #558b2f;
+            font-weight: bold;
+        }
+
+        #menu-box li a:hover {
+            background-color: #dcedc8;
+            color: #33691e;
+        }
+
+        body { padding-top: 60px; }
+
+        .hero-section {
+            background-color: #8bc34a;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .hero-section p {
+            font-size: 1rem;
+            font-weight: bold;
+            word-break: keep-all;
+        }
+
+        .content-section {
+            padding: 30px 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .content-section h2 {
+            font-size: 1.3rem;
+            color: #33691e;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #8bc34a;
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        .content-section h3 {
+            font-size: 1.1rem;
+            color: #558b2f;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        
+        .toggle-title:after {
+            content: " ▼";
+            font-size: 0.8rem;
+        }
+
+        .project-desc {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .info-box {
+            background-color: #f1f8e9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .info-box li {
+            margin-bottom: 5px;
+        }
+
+        .project-img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+
+        .check-list li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .check-list li:before {
+            content: "✔";
+            position: absolute;
+            left: 0;
+            color: #8bc34a;
+            font-size: 0.8rem;
+            top: 3px;
+        }
+
+        .audio-container {
+            text-align: center;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-top: 1px solid #eee;
+        }
+
+        audio {
+            width: 100%;
+            height: 30px;
+            margin-top: 5px;
+        }
+
+        #main-footer {
+            background-color: #33691e;
+            color: #dcedc8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+    </style>
+
+    <script>
+        $(document).ready(function(){
+            $(".check-list").hide();
+            $(".toggle-title").click(function(){
+                $(this).next(".check-list").slideToggle();
+            });
+        });
+    </script>
+</head>
+<body>
+
+    <div id="main-header">
+        <div class="container">
+            <label for="checkbox">▼</label>
+            <h1>최서의 포트폴리오</h1>
+            <input type="checkbox" id="checkbox">
+            
+            <ul id="menu-box">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="project.html">PROJECT</a></li>
+                <li><a href="skill.html">SKILL</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="hero-section">
+        <p>
+            "작은 시도들이 모여 단단한 실력이 됩니다.<br>
+            결과보다 과정을, 요령보다 원리를 배웁니다."
+        </p>
+    </div>
+
+    <section class="content-section">
+        <h2>프로젝트</h2>
+        <p class="project-desc">나를 담은 모바일 웹페이지</p>
+        
+        <img src="project.png" alt="웹페이지 프로젝트 이미지" class="project-img">
+        
+        <p style="color:#33691e; font-weight:bold; margin-bottom:15px;">
+            "나의 강점과 가치관을 시각적으로 표현한 반응형 모바일 웹페이지"
+        </p>
+
+        <div class="info-box">
+            <ul>
+                <li><b>사용 기술 :</b> HTML5, CSS3, jQuery</li>
+                <li><b>나의 역할 :</b> 기획, 디자인, 개발</li>
+            </ul>
+        </div>
+
+        <h3 class="toggle-title">작업 과정 & 성과 (Click)</h3>
+        
+        <ul class="check-list">
+            <li>단순한 정보 전달을 넘어, 퍼스널 컬러인 '연두색'을 활용하여 눈길을 끌었습니다.</li>
+            <li>모바일 환경(UI/UX)을 고려하여 가독성 높은 레이아웃을 직접 설계했습니다.</li>
+            <li>코드의 들여쓰기와 주석을 규칙적으로 정리하여 유지보수가 쉽도록 작성했습니다.</li>
+            <li>jQuery의 slideToggle 기능을 활용하여 상세 내용을 동적으로 보여줍니다.</li>
+        </ul>
+
+        <h3>배운 점</h3>
+        <p style="background-color: #fffde7; padding: 10px; border-radius: 5px; border: 1px solid #fff9c4;">
+            웹의 기본 구조를 이해하고, 내가 의도한 대로 화면을 구현하는 성취감을 느꼈습니다.
+        </p>
+    </section>
+
+    <div class="audio-container">
+        <p style="font-size: 0.8rem; color: #558b2f; margin-bottom: 5px;">▼SUNO로 제작되었습니다.</p>
+        <audio src="music.mp3" controls loop></audio>
+    </div>
+
+    <footer id="main-footer">
+        <p>Copyright 2025. Choi Seoui. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

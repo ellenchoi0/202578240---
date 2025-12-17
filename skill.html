@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>최서의 - 역량</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: '맑은 고딕', sans-serif; line-height: 1.6; color: #333; }
+        li { list-style: none; }
+        a { text-decoration: none; color: inherit; }
+
+        .container { padding: 0 20px; }
+
+        #main-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 60px;
+            background-color: white;
+            border-bottom: 2px solid #8bc34a;
+            z-index: 1000;
+        }
+
+        #main-header h1 {
+            text-align: left;
+            line-height: 60px;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        #main-header label {
+            float: right;
+            margin-top: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 40px;
+            height: 30px;
+            text-align: center;
+            line-height: 30px;
+            border: 1px solid #8bc34a;
+            border-radius: 5px;
+            color: #8bc34a;
+        }
+
+        #checkbox { display: none; }
+
+        #menu-box {
+            display: none;
+            position: fixed;
+            top: 60px; left: 0; right: 0;
+            background-color: #f1f8e9;
+            border-bottom: 1px solid #c5e1a5;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #checkbox:checked ~ #menu-box {
+            display: block;
+        }
+
+        #menu-box li a {
+            display: block;
+            padding: 15px 20px;
+            border-bottom: 1px solid #dcedc8;
+            text-align: left;
+            color: #558b2f;
+            font-weight: bold;
+        }
+
+        #menu-box li a:hover {
+            background-color: #dcedc8;
+            color: #33691e;
+        }
+
+        body { padding-top: 60px; }
+
+        .content-section {
+            padding: 30px 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .content-section h3 {
+            color: #33691e;
+            border-left: 5px solid #8bc34a;
+            padding-left: 10px;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .history-list li {
+            margin-bottom: 20px;
+            border-bottom: 1px dashed #ddd;
+            padding-bottom: 15px;
+        }
+
+        .history-list li:last-child {
+            border-bottom: none;
+        }
+
+        .date {
+            font-weight: bold;
+            color: #558b2f;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .detail-text {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .strength-box {
+            background-color: #f1f8e9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .strength-title {
+            font-weight: bold;
+            color: #33691e;
+            font-size: 1.05rem;
+            margin-bottom: 5px;
+        }
+
+        .content-img {
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+
+        .audio-container {
+            text-align: center;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-top: 1px solid #eee;
+        }
+
+        audio {
+            width: 100%;
+            height: 30px;
+            margin-top: 5px;
+        }
+
+        #main-footer {
+            background-color: #33691e;
+            color: #dcedc8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-header">
+        <div class="container">
+            <label for="checkbox">▼</label>
+            <h1>최서의 포트폴리오</h1>
+            <input type="checkbox" id="checkbox">
+            
+            <ul id="menu-box">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="project.html">PROJECT</a></li>
+                <li><a href="skill.html">SKILL</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <section class="content-section">
+        <h3>역량</h3>
+        <img src="skill.jpg" alt="학습 활동 이미지" class="content-img">
+        
+        <ul class="history-list">
+            <li>
+                <span class="date">2025.03 ~ 현재</span>
+                <b>한신대학교 AI.SW계열 재학</b>
+                <p class="detail-text">
+                    - 컴퓨터 구조, 파이썬 프로그래밍, 자료구조 등 전공 기초 과목 수강<br>
+                    - WebDB 랩실 활동
+                </p>
+            </li>
+            <li>
+                <span class="date">2025</span>
+                <b>개인 프로젝트</b>
+                <p class="detail-text">
+                    - 자기소개 웹페이지 기획 및 개발<br>
+                    - 자기주도적 학습을 통해 웹 프론트엔드 기초 습득
+                </p>
+            </li>
+        </ul>
+    </section>
+
+    <section class="content-section">
+        <h3>업무 강점</h3>
+        
+        <div class="strength-box">
+            <div class="strength-title">👂 경청</div>
+            <p>타인의 의견을 존중하며, 요점을 정확히 파악하여 오해 없는 소통을 합니다.</p>
+        </div>
+
+        <div class="strength-box">
+            <div class="strength-title">📅 계획</div>
+            <p>기억력의 한계를 기록으로 극복합니다. 마감 기한은 반드시 지킵니다.</p>
+        </div>
+
+        <div class="strength-box">
+            <div class="strength-title">🔥 끈기</div>
+            <p>오류가 해결될 때까지 포기하지 않습니다.</p>
+        </div>
+    </section>
+
+    <div class="audio-container">
+        <p style="font-size: 0.8rem; color: #558b2f; margin-bottom: 5px;">▼SUNO로 제작되었습니다.</p>
+        <audio src="music.mp3" controls loop></audio>
+    </div>
+
+    <footer id="main-footer">
+        <p>Copyright 2025. Choi Seoui. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>최서의 - 포트폴리오</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: '맑은 고딕', sans-serif; line-height: 1.6; color: #333; }
+        li { list-style: none; }
+        a { text-decoration: none; color: inherit; }
+        img { vertical-align: middle; }
+    </style>
+    <style>
+        .container { padding: 0 20px; }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid #dcedc8;
+            margin-bottom: 20px;
+            object-fit: cover;
+            background-color: white;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background-color: white;
+            color: #558b2f;
+            padding: 10px 25px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+    <style>
+        #main-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 60px;
+            background-color: white;
+            border-bottom: 2px solid #8bc34a;
+            z-index: 1000;
+        }
+        #main-header h1 {
+            position: absolute;
+            left: 20px;
+            line-height: 60px;
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        #main-header label {
+            float: right;
+            margin-top: 15px;
+            cursor: pointer;
+            font-size: 1.5rem;
+            color: #8bc34a;
+            border: 1px solid #8bc34a;
+            border-radius: 5px;
+            width: 40px;
+            height: 30px;
+            text-align: center;
+            line-height: 28px;
+        }
+
+        #checkbox { display: none; }
+        
+        #main-header nav {
+            display: none;
+            position: absolute;
+            top: 60px; left: 0; right: 0;
+            background-color: #f1f8e9;
+            border-bottom: 1px solid #c5e1a5;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        #checkbox:checked + nav {
+            display: block;
+        }
+        
+        #main-header nav li a {
+            display: block;
+            padding: 15px 25px;
+            border-bottom: 1px solid #dcedc8;
+            color: #558b2f;
+            font-weight: bold;
+            text-align: left;
+        }
+        #main-header nav li a:hover {
+            background-color: #dcedc8;
+            color: #33691e;
+        }
+    </style>
+    <style>
+        body { padding-top: 60px; }
+        
+        #main-content {
+            background-color: #8bc34a;
+            color: white;
+            text-align: center;
+            padding: 50px 0;
+            min-height: 500px;
+        }
+        #main-content h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        #main-content p {
+            margin-bottom: 15px;
+            word-break: keep-all;
+        }
+        .tagline {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #f1f8e9;
+            margin-bottom: 20px;
+        }
+        .keywords {
+            background-color: rgba(255,255,255,0.2);
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            display: inline-block;
+        }
+
+        #sub-content {
+            background-color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        audio {
+            width: 80%;
+            margin-top: 10px;
+        }
+
+        #main-footer {
+            background-color: #33691e;
+            color: #dcedc8;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8rem;
+        }
+    </style>
+    <script>
+        window.onload = function() {
+            var btn = document.querySelector('.contact-btn');
+            if(btn) {
+                btn.addEventListener('click', function() {
+                    alert("최서의(ellenchoi@hs.ac.kr)에게 메일을 보냅니다.");
+                });
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="main-header">
+        <header class="container">
+            <div>
+                <label for="checkbox">▼</label>
+                <h1>최서의 포트폴리오</h1>
+            </div>
+            <input id="checkbox" type="checkbox">
+            <nav>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="project.html">PROJECT</a></li>
+                    <li><a href="skill.html">SKILL</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+    
+    <div id="main-content">
+        <article class="container">
+            <img src="profile.png" class="profile-img" alt="최서의 프로필">
+            
+            <h1>최서의</h1>
+            
+            <p class="tagline">"오류는 끈기로 잡고, 사람은 소통으로 얻습니다."</p>
+            
+            <p>
+                오류는 끈기로, 사람은 소통으로.<br>
+                멈춤 없는 성장을 꿈꾸는 20살,<br>
+                한신대 AI.SW계열의 학생 최서의입니다.
+            </p>
+            
+            <p class="keywords">#AI_SW전공 #집요한_해결사 #소통형_개발자</p>
+            <br>
+            
+            <a href="mailto:ellenchoi@hs.ac.kr" class="contact-btn">[이메일 보내기]</a>
+        </article>
+    </div>
+
+    <div id="sub-content">
+        <article class="container">
+            <p style="color:#666; font-size:0.9rem; margin-bottom:5px;">▼SUNO로 제작되었습니다.</p>
+            <audio src="music.mp3" controls loop></audio>
+        </article>
+    </div>
+
+    <div id="main-footer">
+        <footer class="container">
+            <div>© 2025 Choi Seoui. All rights reserved.</div>
+        </footer>
+    </div>
+</body>
+</html>
